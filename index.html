@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minitrue - 完全オフラインのプライベート日記アプリ</title>
+  <link rel="stylesheet" href="house.css">
+  <link rel="stylesheet" href="app.css?v=2">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <img src="assets/app-logo.jpeg" alt="Minitrue Logo" class="mark fade-img">
+      <span class="name">Minitrue</span>
+      <nav>
+        <a href="privacy.html">プライバシーポリシー</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div class="telescreen" aria-label="テレスクリーン">
+          <div class="telescreen-bar">
+            <span class="telescreen-id">TELESCREEN // UNIT 1984</span>
+            <span class="telescreen-rec"><span class="rec-dot" aria-hidden="true"></span>ACTIVE</span>
+          </div>
+          <div class="telescreen-eye" id="hero-eye" aria-hidden="true"></div>
+          <p class="telescreen-invert">BIG BROTHER IS WATCHING — ただし、この端末の中には届かない。</p>
+        </div>
+
+        <h1>あなたの言葉を、<br>あなたのデバイスの中だけで。</h1>
+        <p class="lead">Minitrue（ミニトゥルー）は、完全にオフラインで動作する次世代のプライベート日記アプリです。外部サーバーへ日記のテキストが送信されることは一切ありません。</p>
+
+        <div class="hero-cta">
+          <a class="btn-store" href="https://apps.apple.com/jp/app/id6780364619" target="_blank" rel="noopener noreferrer">
+            <svg width="22" height="26" viewBox="0 0 22 26" fill="currentColor" aria-hidden="true"><path d="M18.17 13.76c-.03-2.97 2.42-4.4 2.53-4.47-1.38-2.02-3.53-2.3-4.29-2.33-1.82-.19-3.57 1.08-4.5 1.08-.93 0-2.36-1.06-3.89-1.03-1.99.03-3.83 1.16-4.86 2.95-2.08 3.6-.53 8.94 1.49 11.86.99 1.43 2.17 3.04 3.72 2.98 1.49-.06 2.06-.96 3.86-.96 1.8 0 2.31.96 3.89.93 1.61-.03 2.62-1.46 3.6-2.9 1.14-1.66 1.61-3.27 1.63-3.35-.04-.02-3.15-1.21-3.18-4.76zM15.22 5.05c.82-1 1.38-2.38 1.23-3.77-1.19.05-2.63.79-3.48 1.79-.76.88-1.43 2.29-1.25 3.64 1.33.1 2.68-.67 3.5-1.66z"/></svg>
+            <span>
+              <span class="small">Download on the</span>
+              <span class="big">App Store</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk sim-sec" aria-label="監視が届かないシミュレーション">
+      <div class="wrap">
+        <div class="sim-frame">
+          <div class="sim-head">
+            <div class="sim-eye" id="sim-eye" aria-hidden="true"></div>
+            <span class="sim-eye-label" id="sim-eye-label">監視: 待機中</span>
+            <span class="sim-seal" id="sim-seal"></span>
+          </div>
+          <div class="sim-body">
+            <p class="sim-text" id="sim-text"></p>
+          </div>
+          <div class="sim-foot">
+            <span class="sim-status" id="sim-status">ローカル記録中...</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk posters-sec" aria-label="特徴">
+      <div class="wrap">
+        <div class="posters">
+          <article class="poster poster-a">
+            <div class="poster-band">DIRECTIVE // OFFLINE</div>
+            <h2>完全オフライン動作</h2>
+            <p>データ通信は一切行わず、入力された日記はすべて端末内の安全なストレージに暗号化されて保存されます。プライバシー漏洩のリスクはゼロです。</p>
+          </article>
+
+          <article class="poster poster-b">
+            <div class="poster-band">DIRECTIVE // LOCAL AI</div>
+            <h2>オンデバイスAI（GGUFモデル）</h2>
+            <p>デバイスの内蔵プロセッサ上で動作する本物のローカルLLMをサポート。外部APIキーやクラウド通信なしで、プライベートにAI分析を実行します。</p>
+          </article>
+
+          <article class="poster poster-c">
+            <div class="poster-band">DIRECTIVE // DARK UI</div>
+            <h2>洗練されたダークUI</h2>
+            <p>夜間の書き込みでも目に優しい、余計な装飾を削ぎ落としたスタイリッシュな極限のダークテーマ。書くことだけに集中できます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk film-sec" aria-label="記録フィルム">
+      <div class="wrap">
+        <h2>記録フィルム</h2>
+        <p class="sub">外部に送信されない、端末内だけの記録。</p>
+        <div class="filmstrip">
+          <figure class="film-frame frame-1">
+            <div class="shot">
+              <img src="assets/app-screenshot-1.jpeg" alt="Minitrue スクリーンショット 1" class="fade-img">
+            </div>
+            <figcaption>端末内の安全なストレージに暗号化されて保存。</figcaption>
+          </figure>
+          <figure class="film-frame frame-2">
+            <div class="shot">
+              <img src="assets/app-screenshot-2.jpeg" alt="Minitrue スクリーンショット 2" class="fade-img">
+            </div>
+            <figcaption>内蔵プロセッサ上で動作する本物のローカルLLM。</figcaption>
+          </figure>
+          <figure class="film-frame frame-3">
+            <div class="shot">
+              <img src="assets/app-screenshot-3.jpeg" alt="Minitrue スクリーンショット 3" class="fade-img">
+            </div>
+            <figcaption>書くことだけに集中できる極限のダークテーマ。</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="blk closing-sec">
+      <div class="wrap">
+        <div class="closing-box">
+          <p class="closing-line">外部サーバーへ日記のテキストが送信されることは一切ありません。</p>
+          <a class="btn-store" href="https://apps.apple.com/jp/app/id6780364619" target="_blank" rel="noopener noreferrer">
+            <svg width="22" height="26" viewBox="0 0 22 26" fill="currentColor" aria-hidden="true"><path d="M18.17 13.76c-.03-2.97 2.42-4.4 2.53-4.47-1.38-2.02-3.53-2.3-4.29-2.33-1.82-.19-3.57 1.08-4.5 1.08-.93 0-2.36-1.06-3.89-1.03-1.99.03-3.83 1.16-4.86 2.95-2.08 3.6-.53 8.94 1.49 11.86.99 1.43 2.17 3.04 3.72 2.98 1.49-.06 2.06-.96 3.86-.96 1.8 0 2.31.96 3.89.93 1.61-.03 2.62-1.46 3.6-2.9 1.14-1.66 1.61-3.27 1.63-3.35-.04-.02-3.15-1.21-3.18-4.76zM15.22 5.05c.82-1 1.38-2.38 1.23-3.77-1.19.05-2.63.79-3.48 1.79-.76.88-1.43 2.29-1.25 3.64 1.33.1 2.68-.67 3.5-1.66z"/></svg>
+            <span>
+              <span class="small">Download on the</span>
+              <span class="big">App Store</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>&copy; 2026 Minitrue. All rights reserved.</span>
+      <span class="spacer"></span>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </div>
+  </footer>
+
+  <script src="dots.js"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
